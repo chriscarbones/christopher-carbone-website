@@ -3,11 +3,11 @@ layout: ../../layouts/EssayLayout.astro
 title: Living Real Emotions Through Imagined Circumstances
 description: How the mind can produce a genuine emotional response to a story that may not be true.
 status: Rough draft
-version: "0.1"
+version: "0.2"
 readingTime: Approximately 7 minutes
 draft: true
 takeawayTitle: Notice the flashing yellow light.
-takeaway: Then separate what happened from what your mind added.
+takeaway: Slow down, identify what actually happened, and investigate the story your mind supplied.
 date: 2026-07-26
 category: Anxiety & interpretation
 featured: true
@@ -15,17 +15,29 @@ featured: true
 
 One of the questions actors get asked more than almost any other is, “How do you cry on cue?”
 
-Most people assume there is a trick. Maybe they imagine an actor remembering a painful event, forcing tears, or learning to switch emotion on and off.
+Most people assume there’s a trick.
 
-The reality is more interesting. One of the ideas associated with Konstantin Stanislavski’s approach to acting is that a performer can experience real emotion under imaginary circumstances. The actor knows the hospital room is a set. They know the person dying in front of them is another actor. The loss exists only inside the scene.
+Maybe they think actors remember a sad event from childhood. Maybe they imagine there’s a technique that allows someone to turn emotions on and off like flipping a light switch.
 
-Yet the tears can be real. The tightness in the chest can be real. The grief can be real.
+The truth is both simpler and more fascinating.
 
-The circumstances are imagined. The emotion is not.
+One of the central ideas behind Konstantin Stanislavski’s approach to acting was that an actor could experience **real emotion through imaginary circumstances**. The actor knows the scene isn’t real. They know the person lying in the hospital bed is another actor. They know the funeral, breakup, or goodbye exists only on a stage or movie set.
 
-Actors are not the only people capable of doing this.
+Yet the tears are often real.
+
+The racing heart is real.
+
+The grief is real.
+
+The circumstances are imagined.
+
+The emotion is not.
+
+It occurred to me that actors aren’t the only people capable of doing this.
 
 Most of us do it every day.
+
+We just don’t realize we’re doing it.
 
 ## The stopwatch
 
@@ -35,7 +47,11 @@ You wait for the reply bubble to appear.
 
 Nothing.
 
-No big deal. You put your phone down. But inside your head, a stopwatch has already started ticking.
+No big deal.
+
+You put your phone down.
+
+But inside your head, a stopwatch has already started ticking.
 
 Ten seconds.
 
@@ -47,56 +63,146 @@ Five minutes.
 
 *Why haven’t they texted me back?*
 
-At first, it may be simple curiosity. Then uncertainty starts producing explanations. Maybe they are angry. Maybe you said something wrong. Maybe they are avoiding you.
+If you’re like most people, your mind doesn’t enjoy unanswered questions.
 
-Your body begins responding before you have established that any of those explanations are true. Your shoulders tighten. Your stomach drops. Your breathing changes. Perhaps your heart beats a little faster.
+It starts writing.
+
+Maybe they’re upset with me.
+
+Maybe I said something wrong.
+
+Maybe they’re avoiding me.
+
+Something interesting has happened.
+
+Your body has already begun responding to a story that may or may not be true.
+
+Your shoulders tighten.
+
+Your stomach sinks.
+
+Your breathing changes.
 
 The anxiety is real.
 
-Whether the story is real is another question.
+Whether the story is real is another question entirely.
 
-## What happened—and what did you add?
+One of the central ideas of Cognitive Behavioral Therapy, developed by psychiatrist Aaron Beck, is that our emotional reactions are influenced not only by events themselves but by the meaning we assign to those events. Often those interpretations happen so quickly that we mistake them for reality itself.
 
-One of the central ideas in cognitive therapy is that emotional reactions are shaped not only by events, but by the meaning we assign to them. Those meanings can appear so quickly that they feel less like interpretations and more like direct observations.
+That distinction changed the way I think about anxiety.
 
-But what do we actually know in this example?
+## The flashing yellow light
 
-You sent a text. Your friend has not replied yet.
+Over time, I’ve started thinking of those physical sensations as a **flashing yellow light**.
 
-That is everything we know.
+Not a red light.
 
-“They are angry with me” may be possible. So are dozens of other explanations. They may be driving, working, eating dinner, watching a movie, taking a nap, or simply not looking at their phone.
+Not an emergency.
 
-The point is not to replace an upsetting assumption with a reassuring assumption. We do not know that they are busy any more than we know that they are angry.
+A flashing yellow light.
 
-The point is to recognize uncertainty.
+Proceed—but with caution.
 
-Just because you feel anxious does not necessarily mean there is a reason to be anxious.
+Slow down before accepting the first story your mind has written.
+
+Because just because you feel anxious doesn’t necessarily mean there’s a reason to be anxious.
 
 There might be.
 
 There might not be.
 
-That is exactly the point.
+That’s exactly the point.
 
-## The flashing yellow light
+The feeling deserves attention.
 
-I have started thinking of the body’s early signs of anxiety as a flashing yellow light.
+The explanation deserves investigation.
 
-Not a red light. Not proof of an emergency. A flashing yellow light means proceed with caution. Slow down and pay closer attention before continuing.
+When I notice that flashing yellow light, I try to do something that has helped me more times than I can count.
 
-The tight shoulders, faster heartbeat, shallow breathing, or knot in the stomach do not prove that the first explanation your mind supplied is correct. They tell you that something has activated your attention.
+I stop trying to get rid of the anxiety.
 
-That is the moment to ask three questions:
+Instead, I interview it.
+
+## Interview the feeling
+
+*What else is going on today?*
+
+Usually, the answer isn’t just one thing.
+
+I have a presentation coming up that I haven’t finished preparing for.
+
+My dad is coming over tomorrow, and I’ve been thinking about that more than I realized.
+
+I’m waiting to hear about a raise at work.
+
+There’s a difficult conversation I’ve been putting off.
+
+Something unfinished.
+
+Something uncertain.
+
+At first, it feels like one giant, mysterious ball of anxiety.
+
+But as I begin naming each piece, something changes.
+
+The anxiety becomes smaller.
+
+Not because any of the problems disappeared. They’re all still there. But they’ve stopped being one enormous, unnamed feeling. They’ve become several understandable problems.
+
+More often than not, I realize that one of them is carrying most of the emotional weight.
+
+Maybe it’s the presentation.
+
+I’ve given presentations before.
+
+I’m nervous every single time.
+
+And every single time, they’ve gone well.
+
+I still need to prepare. But I no longer need to convince myself that catastrophe is inevitable.
+
+My anxiety doesn’t disappear.
+
+It probably shouldn’t.
+
+But maybe it drops from a nine to a five.
+
+And sometimes that difference is enormous.
+
+Five is uncomfortable.
+
+Nine is paralyzing.
+
+That simple conversation with myself often gives me enough room to think clearly again.
+
+Therapy, at least the way I think about it, isn’t about convincing someone their feelings are wrong.
+
+Feelings are real.
+
+They’re important.
+
+Sometimes they’re even lifesaving.
+
+But feelings don’t always explain themselves accurately.
+
+Sometimes they simply tell us that something deserves our attention.
+
+Our job is to figure out what.
+
+The next time you notice your shoulders tighten, your stomach drop, or your mind begin writing a story before all the facts are in, treat it like a flashing yellow light.
+
+Slow down.
+
+Ask yourself:
 
 1. **What actually happened?**
 2. **What story did my mind immediately tell me?**
 3. **What evidence do I have for that story?**
 
-You do not have to decide that your first interpretation is wrong. You only have to remember that it is not automatically right.
+You may discover that your first interpretation was exactly right.
 
-The actor intentionally creates an imaginary circumstance vivid enough to produce a real emotion. Outside the theater, our minds can do something similar without our permission and without announcing that a story has been added.
+Or you may discover that your mind, much like a talented actor, created a very real emotional experience from circumstances that existed mostly in imagination.
 
-The emotion remains real.
+The emotion was real.
 
-The story may simply need another look.
+The story simply needed another look.

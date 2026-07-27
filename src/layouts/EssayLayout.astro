@@ -16,10 +16,11 @@ const canonical = new URL(Astro.url.pathname, 'https://christopher-carbone.com')
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap nav"><a class="brand" href="/"><strong>Christopher Carbone</strong><span>Associate Clinical Social Worker</span></a><button id="menu" aria-expanded="false">Menu</button><nav id="nav"><a href="/#about">About</a><a href="/essays/">Essays</a><a href="/#practice">Future Practice</a><a href="/#contact">Contact</a></nav></div></header>
+<header class="site-header"><div class="wrap nav"><a class="brand" href="/"><strong>Christopher Carbone</strong><span>Associate Clinical Social Worker</span></a><button id="menu" aria-expanded="false">Menu</button><nav id="nav"><a href="/#about">About</a><a href="/essays/">Essays</a><a href="/#practice">Future Practice</a><a href="/#contact">Contact</a></nav></div></header>
 <main id="main">
 <article class="article-page">
   <header class="article-head wrap">
+    <a class="essay-back" href="/essays/">← All essays</a>
     <p class="eyebrow">{frontmatter.status} · Version {frontmatter.version}</p>
     <h1>{frontmatter.title}</h1>
     <p class="article-deck">{frontmatter.description}</p>
@@ -27,7 +28,6 @@ const canonical = new URL(Astro.url.pathname, 'https://christopher-carbone.com')
   </header>
   <div class="wrap article-grid">
     <div class="article-body">
-      {frontmatter.draft && <div class="draft-note"><strong>This essay is a working draft.</strong><p>It is being published before it is finished so the central idea and language can be refined through revision.</p></div>}
       <slot />
       <div class="article-disclaimer"><strong>Educational information only.</strong> This essay is not psychotherapy, diagnosis, or individualized clinical advice.</div>
     </div>
