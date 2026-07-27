@@ -1,25 +1,25 @@
 # Christopher Carbone Website
 
-Astro site deployed through Cloudflare Workers static assets.
+Astro static website prepared for GitHub and Cloudflare Pages.
 
-## Add a new essay
+## Local development
 
-1. Duplicate an existing `.md` file in `src/pages/essays/`.
-2. Change the frontmatter and essay text.
-3. Commit to GitHub.
-4. Cloudflare rebuilds and deploys automatically.
+```bash
+npm install
+npm run dev
+```
 
-The Essays index is generated automatically from the Markdown files.
+## Production build
 
-## Contact form
+```bash
+npm run build
+```
 
-The homepage form sends to `chris.carbone@gmail.com` through FormSubmit. The first live submission triggers an activation email from FormSubmit. Approve it once, then submit a second test.
+The generated website is written to `dist/`.
 
-Do not invite confidential or clinical information through this form.
+## Cloudflare Pages settings
 
-## Commands
-
-- `npm install`
-- `npm run dev`
-- `npm run build`
-- `npm run deploy`
+- Framework preset: Astro
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Root directory: `/`

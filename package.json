@@ -6,13 +6,9 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview",
-    "deploy": "npm run build && wrangler deploy"
+    "preview": "astro preview"
   },
   "dependencies": {
-    "astro": "^5.13.5"
-  },
-  "devDependencies": {
-    "wrangler": "^4.28.1"
+    "astro": "^5.0.0"
   }
 }
