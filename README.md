@@ -1,48 +1,25 @@
-# Christopher Carbone Website — Astro + Cloudflare Workers
+# Christopher Carbone Website
 
-This replaces the plain HTML version with an Astro project configured for Cloudflare Workers Static Assets.
+Astro site deployed through Cloudflare Workers static assets.
 
-## Cloudflare dashboard settings
+## Add a new essay
 
-When connecting the GitHub repository in **Workers & Pages → Create application → Continue with GitHub**, use:
+1. Duplicate an existing `.md` file in `src/pages/essays/`.
+2. Change the frontmatter and essay text.
+3. Commit to GitHub.
+4. Cloudflare rebuilds and deploys automatically.
 
-- **Project name:** `christopher-carbone-website`
-- **Build command:** `npm run build`
-- **Deploy command:** `npx wrangler deploy`
+The Essays index is generated automatically from the Markdown files.
 
-Cloudflare reads `wrangler.jsonc` and publishes the generated `dist` folder.
+## Contact form
 
-## Replace the existing GitHub files
+The homepage form sends to `chris.carbone@gmail.com` through FormSubmit. The first live submission triggers an activation email from FormSubmit. Approve it once, then submit a second test.
 
-Delete the old repository files, then upload everything inside this folder to the repository root. You should see:
+Do not invite confidential or clinical information through this form.
 
-- `package.json`
-- `astro.config.mjs`
-- `wrangler.jsonc`
-- `src/`
-- `public/`
+## Commands
 
-Do not upload the enclosing folder itself.
-
-## Local commands
-
-```bash
-npm install
-npm run dev
-npm run build
-```
-
-## After deployment
-
-In the Worker project, open **Settings → Domains & Routes → Add custom domain** and add:
-
-`christopher-carbone.com`
-
-Then add `www.christopher-carbone.com` if desired and redirect one version to the other.
-
-
-## Contact form activation
-
-The contact form posts to FormSubmit and sends submissions to `chris.carbone@gmail.com`. The first test submission triggers a verification email. Open that email and approve the form before public submissions will be delivered.
-
-Do not use the form for confidential or clinical information.
+- `npm install`
+- `npm run dev`
+- `npm run build`
+- `npm run deploy`

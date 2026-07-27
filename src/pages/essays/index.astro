@@ -1,0 +1,43 @@
+---
+import '../../styles/global.css';
+const year = new Date().getFullYear();
+const modules = import.meta.glob('./*.md', { eager: true });
+const essays = Object.entries(modules).map(([path, mod]) => {
+  const slug = path.split('/').pop()?.replace('.md','');
+  return { slug, ...(mod.frontmatter ?? {}) };
+}).sort((a,b) => String(b.date).localeCompare(String(a.date)));
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Essays by Christopher Carbone, ASW, on creativity, anxiety, interpretation, and psychotherapy." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://christopher-carbone.com/essays/" />
+  <title>Essays | Christopher Carbone, ASW</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav"><a class="brand" href="/"><strong>Christopher Carbone</strong><span>Associate Clinical Social Worker</span></a><button id="menu" aria-expanded="false">Menu</button><nav id="nav"><a href="/#about">About</a><a href="/essays/">Essays</a><a href="/#practice">Future Practice</a><a href="/#contact">Contact</a></nav></div></header>
+<main id="main">
+<section class="article-head wrap"><p class="eyebrow">Essays</p><h1>Questions about creativity, identity, and the stories we believe.</h1><p class="article-deck">Working essays, observations, and practical ideas at the intersection of mental health and creative life.</p></section>
+<section class="essays"><div class="wrap"><div class="essaygrid">
+{essays.map((essay, i) => (
+  <a class={`essay ${i===0 ? 'big' : ''}`} href={`/essays/${essay.slug}/`}>
+    <div class={`art ${i%3===0?'a1':i%3===1?'a2':'a3'}`}></div>
+    <small>{essay.status} · {essay.category}</small>
+    <h3>{essay.title}</h3>
+    <p>{essay.description}</p>
+    <span class="readmore">Read essay →</span>
+  </a>
+))}
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>Christopher Carbone, ASW</strong><p>MFA, American Film Institute<br />MSW, California Baptist University</p></div><div><p>Educational and professional information only. This website does not create a therapist-client relationship.</p></div><div><a href="/#about">About</a><a href="/essays/">Essays</a><a href="/#practice">Future Practice</a><a href="/#contact">Contact</a></div></div><div class="wrap bottom">© {year} Christopher Carbone</div></footer>
+<script is:inline>
+  const menu = document.querySelector('#menu'); const nav = document.querySelector('#nav');
+  menu?.addEventListener('click',()=>{const open=nav?.classList.toggle('open')??false;menu.setAttribute('aria-expanded',String(open));});
+</script>
+</body>
+</html>

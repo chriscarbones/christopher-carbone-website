@@ -1,0 +1,53 @@
+---
+import '../styles/global.css';
+const { frontmatter } = Astro.props;
+const year = new Date().getFullYear();
+const canonical = new URL(Astro.url.pathname, 'https://christopher-carbone.com').toString();
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content={frontmatter.description} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href={canonical} />
+  <title>{frontmatter.title} | Christopher Carbone, ASW</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav"><a class="brand" href="/"><strong>Christopher Carbone</strong><span>Associate Clinical Social Worker</span></a><button id="menu" aria-expanded="false">Menu</button><nav id="nav"><a href="/#about">About</a><a href="/essays/">Essays</a><a href="/#practice">Future Practice</a><a href="/#contact">Contact</a></nav></div></header>
+<main id="main">
+<article class="article-page">
+  <header class="article-head wrap">
+    <p class="eyebrow">{frontmatter.status} · Version {frontmatter.version}</p>
+    <h1>{frontmatter.title}</h1>
+    <p class="article-deck">{frontmatter.description}</p>
+    <div class="article-meta">By Christopher Carbone, ASW · {frontmatter.readingTime}</div>
+  </header>
+  <div class="wrap article-grid">
+    <div class="article-body">
+      {frontmatter.draft && <div class="draft-note"><strong>This essay is a working draft.</strong><p>It is being published before it is finished so the central idea and language can be refined through revision.</p></div>}
+      <slot />
+      <div class="article-disclaimer"><strong>Educational information only.</strong> This essay is not psychotherapy, diagnosis, or individualized clinical advice.</div>
+    </div>
+    <aside class="article-aside">
+      <div class="aside-box">
+        <p class="eyebrow">Working takeaway</p>
+        <p><strong>{frontmatter.takeawayTitle}</strong></p>
+        <p>{frontmatter.takeaway}</p>
+      </div>
+      <a class="textlink" href="/essays/">← Back to essays</a>
+    </aside>
+  </div>
+</article>
+</main>
+<footer><div class="wrap foot"><div><strong>Christopher Carbone, ASW</strong><p>MFA, American Film Institute<br />MSW, California Baptist University</p></div><div><p>Educational and professional information only. This website does not create a therapist-client relationship.</p></div><div><a href="/#about">About</a><a href="/essays/">Essays</a><a href="/#practice">Future Practice</a><a href="/#contact">Contact</a></div></div><div class="wrap bottom">© {year} Christopher Carbone</div></footer>
+<script is:inline>
+  const menu = document.querySelector('#menu');
+  const nav = document.querySelector('#nav');
+  menu?.addEventListener('click', () => { const open = nav?.classList.toggle('open') ?? false; menu.setAttribute('aria-expanded', String(open)); });
+  document.querySelectorAll('#nav a').forEach((link) => link.addEventListener('click', () => { nav?.classList.remove('open'); menu?.setAttribute('aria-expanded', 'false'); }));
+</script>
+</body>
+</html>
